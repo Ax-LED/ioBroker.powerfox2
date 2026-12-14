@@ -7,7 +7,7 @@
 // The adapter-core module gives you access to the core ioBroker functions
 // you need to create an adapter
 const utils = require("@iobroker/adapter-core");
-const axios = require("axios").default;
+const axios = require("axios");
 
 // Load your modules here, e.g.:
 // const fs = require("node:fs");
@@ -97,10 +97,10 @@ class Powerfox2 extends utils.Adapter {
   // Nachtstart/Nachtende überspannen Mitternacht (z.B. 22-6 Uhr).
   getCurrentInterval() {
     const hour = new Date().getHours();
-    const nightStart = parseInt(this.config.nightStart) ?? 22;
-    const nightEnd = parseInt(this.config.nightEnd) ?? 6;
-    const dayMs = (parseInt(this.config.dayInterval) ?? 1) * 60 * 1000;
-    const nightMs = (parseInt(this.config.nightInterval) ?? 5) * 60 * 1000;
+    const nightStart = this.config.nightStart ?? 22;
+    const nightEnd = this.config.nightEnd ?? 6;
+    const dayMs = (this.config.dayInterval ?? 1) * 60 * 1000;
+    const nightMs = (this.config.nightInterval ?? 5) * 60 * 1000;
 
     // Nachtstart > Nachtende bedeutet Übernacht-Zeitraum (z.B. 22-6 Uhr)
     const isNight =
@@ -140,13 +140,18 @@ class Powerfox2 extends utils.Adapter {
         // NEUCODE:
         try {
           // --- ÄNDERUNG [DEBUG]: Axios-Request mit URL, Timeout und Dauer loggen ---
+          const apiClient = this.apiClient;
+          if (!apiClient) {
+            throw new Error("Axios API client is not initialized");
+          }
+
           this.log.debug(
-            `API request: GET ${this.apiClient.defaults.baseURL}${curDataUrl}`,
+            `API request: GET ${apiClient.defaults.baseURL}${curDataUrl}`,
           );
           const requestStart = Date.now();
           // --- ENDE ÄNDERUNG ---
 
-          const result = await this.apiClient.get(curDataUrl);
+          const result = await apiClient.get(curDataUrl);
 
           // --- ÄNDERUNG [DEBUG]: Response-Status und Dauer loggen ---
           const requestDuration = ((Date.now() - requestStart) / 1000).toFixed(
