@@ -10,6 +10,7 @@
 		"**/build",
 		"node_modules/",
 		"widgets/",
-		"gulpfile.js"
+		"gulpfile.js",
+		"main.test.js"
 	]
 }
