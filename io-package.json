@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "powerfox2",
-    "version": "0.0.15",
+    "version": "0.0.16",
     "news": {
+      "0.0.16": {
+        "en": "Updated dependencies and TypeScript to version 7\nImproved compatibility with current Node.js versions\nMaintenance and workflow improvements",
+        "de": "Abhängigkeiten und TypeScript auf Version 7 aktualisiert\nKompatibilität mit aktuellen Node.js-Versionen verbessert\nWartungs- und Workflow-Verbesserungen"
+      },
       "0.0.15": {
         "en": "daemon mode with day/night query interval",
         "de": "Daemon-Modus mit Tag/Nacht-Abfrageintervall",
