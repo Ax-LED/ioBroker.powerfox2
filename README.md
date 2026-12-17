@@ -12,7 +12,7 @@
 
 ## powerfox2 adapter for ioBroker
 
-This adapter fetches data from the powerfox cloud (https://www.powerfox.energy/) and makes it usable in iobroker.
+This adapter retrieves data from the Powerfox cloud (https://www.powerfox.energy/) and makes it available in ioBroker.
 
 ## Changelog
 
@@ -25,7 +25,7 @@ This adapter fetches data from the powerfox cloud (https://www.powerfox.energy/)
 - added configurable interval
 - added night time with separately configurable interval
 - Code optimizations
-- (iobroker-bot) Adapter requires node.js >= 20 now.
+- (iobroker-bot) Adapter requires node.js >= 22 now.
 
 ### 0.0.14 (2023-11-19)
 - further code optimizations
@@ -52,25 +52,25 @@ This adapter fetches data from the powerfox cloud (https://www.powerfox.energy/)
 -   (Ax-LED) translated log and debug messages
 
 ### 0.0.7 (2021-11-23)
-* (Ax-LED) minor changes
+- (Ax-LED) minor changes
 
 ### 0.0.6 (2021-11-22)
-* (Ax-LED) minor changes
+- (Ax-LED) minor changes
 
 ### 0.0.5 (2021-11-22)
-* (Ax-LED) minor changes
+- (Ax-LED) minor changes
 
 ### 0.0.4 (2021-11-22)
-* (Ax-LED) minor changes
+- (Ax-LED) minor changes
 
 ### 0.0.3 (2021-11-15)
-* (Ax-LED) minor changes
+- (Ax-LED) minor changes
 
 ### 0.0.2 (2021-11-12)
-* (Ax-LED) minor changes
+- (Ax-LED) minor changes
 
 ### 0.0.1 (2021-11-08)
-* (Ax-LED) initial release
+- (Ax-LED) initial release
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
