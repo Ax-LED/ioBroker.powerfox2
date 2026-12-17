@@ -17,15 +17,9 @@ This adapter fetches data from the powerfox cloud (https://www.powerfox.energy/)
 
 ## Changelog
 
-### **WORK IN PROGRESS**
-- (iobroker-bot) Adapter requires node.js >= 22 now.
-<!--
-	Placeholder for the next version (at the beginning of the line):
-	### **WORK IN PROGRESS**
--->
-### **WORK IN PROGRESS**
-- (copilot) Adapter requires node.js >= 22 now
-
+### 0.0.16
+- Updated dependencies and improved compatibility
+- 
 ### 0.0.15 (2026-03-14)
 - changed from schedule to deamon
 - added "Counter Type" as a column in the settings
