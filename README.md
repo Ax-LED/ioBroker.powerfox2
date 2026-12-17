@@ -16,11 +16,11 @@ This adapter fetches data from the powerfox cloud (https://www.powerfox.energy/)
 
 ## Changelog
 
-### 0.0.16
+### 0.0.16 (2026-12-16)
 - Updated dependencies and improved compatibility
 
 ### 0.0.15 (2026-03-14)
-- changed from schedule to deamon
+- changed from schedule to daemon
 - added "Counter Type" as a column in the settings
 - added configurable interval
 - added night time with separately configurable interval
