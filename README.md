@@ -19,7 +19,7 @@ This adapter fetches data from the powerfox cloud (https://www.powerfox.energy/)
 
 ### 0.0.16
 - Updated dependencies and improved compatibility
-- 
+
 ### 0.0.15 (2026-03-14)
 - changed from schedule to deamon
 - added "Counter Type" as a column in the settings
