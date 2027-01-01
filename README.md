@@ -77,4 +77,4 @@ This adapter retrieves data from the Powerfox cloud (https://www.powerfox.energy
 ## License
 MIT License
 
-Copyright (c) 2023-2026 Ax-LED
+Copyright (c) 2023-2027 Ax-LED
